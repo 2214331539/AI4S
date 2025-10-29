@@ -1,0 +1,39 @@
+# 后端
+ai-research-backend/target/
+ai-research-backend/.mvn/
+ai-research-backend/mvnw
+ai-research-backend/mvnw.cmd
+ai-research-backend/.idea/
+ai-research-backend/*.iml
+ai-research-backend/*.iws
+ai-research-backend/*.ipr
+ai-research-backend/.settings/
+ai-research-backend/.classpath
+ai-research-backend/.project
+
+# 前端
+ai-research-frontend/node_modules/
+ai-research-frontend/dist/
+ai-research-frontend/.vite/
+ai-research-frontend/.env
+ai-research-frontend/.env.local
+ai-research-frontend/.env.production
+ai-research-frontend/.DS_Store
+ai-research-frontend/npm-debug.log*
+ai-research-frontend/yarn-debug.log*
+ai-research-frontend/yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/

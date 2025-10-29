@@ -1,0 +1,82 @@
+/* 1. "暂无数据" 提示的样式 */
+.empty-chart-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  min-height: 300px; /* 保证在父容器高度为0时也能显示 */
+  color: #101318; /* 灰色文字 */
+  font-size: 14px;
+}
+
+/* 2. "大矩阵" 容器样式 */
+.treemap-container {
+  /* 为了实现真正的 "矩形树图" 布局 (非 flex wrap),
+    容器必须是 'position: relative' 
+    来容纳 'position: absolute' 的子卡片。
+    JS 将计算每个卡片的 [top, left, width, height]。
+  */
+  position: relative; 
+  width: 100%;
+  /* 高度是必须的。
+    你可以使用一个固定的高度，或者使用 aspect-ratio 技巧 
+    让它自适应宽度。'aspect-ratio: 16 / 9;' (宽高比)
+    这里我们先用一个固定的最小高度。
+  */
+  min-height: 450px; 
+  overflow: hidden; /* 隐藏可能溢出的部分 */
+  border: 1px solid #eee; /* 添加一个边框 */
+  border-radius: 8px;
+}
+
+/* 3. "小卡片" 样式 */
+.treemap-card {
+  /* 改为 'position: absolute'。
+    top, left, width, height 将由 React 的 style prop 提供。
+  */
+  position: absolute;
+  border-radius: 6px; /* 圆角 */
+  color: white;         /* 文字颜色 */
+  
+  /* 使用 Flex 让卡片内部内容也居中 */
+  display: flex;
+  flex-direction: column; /* 垂直排列 */
+  justify-content: center;
+  align-items: center;
+  
+  padding: 6px; /* 内边距 */
+  box-sizing: border-box; /* 保证 padding 不会撑大卡片 */
+  
+  /* 修改 transition 属性，使其包含位置和大小的变化
+  */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1); /* 动画稍慢 */
+  
+  /* 防止文字溢出 */
+  overflow: hidden;
+  word-break: break-word; /* 在必要时打断单词 */
+  text-align: center;
+}
+
+/* 鼠标悬停时卡片上浮 */
+.treemap-card:hover {
+  transform: scale(1.03); /* 移除 translateY，只缩放 */
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+}
+
+/* 卡片内部 - 名称 */
+.card-name {
+  font-weight: 600; /* 粗体 */
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2); /* 文字阴影，使其在各种背景色上都清晰可见 */
+  line-height: 1.3;
+}
+
+/* 卡片内部 - 热门值 */
+.card-value {
+  font-weight: 400;
+  opacity: 0.9;
+  margin-top: 4px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+

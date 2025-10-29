@@ -1,0 +1,156 @@
+.paper-analysis {
+  width: 100%;
+}
+
+.input-card {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.input-container {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.paper-input {
+  flex: 1;
+  border-radius: 8px;
+}
+
+.analyze-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  min-width: 150px;
+}
+
+.analyze-button:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 0;
+}
+
+.analysis-results {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.title-card {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.paper-title {
+  color: white !important;
+  margin: 0 !important;
+  font-size: 22px;
+}
+
+.analysis-card {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.analysis-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.card-icon {
+  font-size: 24px;
+}
+
+.problem-icon {
+  color: #f59e0b;
+}
+
+.methodology-icon {
+  color: #3b82f6;
+}
+
+.results-icon {
+  color: #10b981;
+}
+
+.card-title {
+  margin: 0 !important;
+  font-size: 18px;
+  color: #1f2937;
+}
+
+.card-divider {
+  margin: 16px 0;
+}
+
+.card-content {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #4b5563;
+  margin: 0 !important;
+  text-align: justify;
+}
+
+.problem-card {
+  border-left: 4px solid #f59e0b;
+}
+
+.methodology-card {
+  border-left: 4px solid #3b82f6;
+}
+
+.results-card {
+  border-left: 4px solid #10b981;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 0;
+  color: #9ca3af;
+}
+
+.empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  color: #d1d5db;
+}
+
+.empty-state p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.example-text {
+  font-size: 14px;
+  margin-top: 8px;
+}

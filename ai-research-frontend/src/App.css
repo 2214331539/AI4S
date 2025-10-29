@@ -1,0 +1,69 @@
+.app-layout {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.app-header {
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 0 24px;
+  height: 64px;
+  line-height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  font-size: 28px;
+  color: #667eea;
+}
+
+.app-title {
+  margin: 0 !important;
+  color: #1f2937;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.app-content {
+  padding: 24px;
+}
+
+.content-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  min-height: calc(100vh - 112px);
+}
+
+.main-tabs {
+  font-size: 16px;
+}
+
+.main-tabs .ant-tabs-nav {
+  margin-bottom: 24px;
+}
+
+.main-tabs .ant-tabs-tab {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px 20px;
+}
+
+.main-tabs .ant-tabs-tab-active {
+  color: #667eea;
+}
+
+.main-tabs .ant-tabs-ink-bar {
+  background: #667eea;
+}
